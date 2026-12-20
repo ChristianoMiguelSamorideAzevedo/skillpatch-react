@@ -87,7 +87,10 @@ Actions such as registering interest are simulated and do not persist informatio
 
 ## Academic Purpose
 
-Developed as a frontend MVP for an Advanced Frontend Development course.
+
+This project was developed as an academic Minimum Viable Product (MVP) for the Advanced Frontend Development course, part of the Postgraduate Program in Full Stack Development at Pontifical Catholic University of Rio de Janeiro (PUC-Rio), Brazil.
+The project demonstrates practical knowledge of React, reusable components, state management, React Router, navigation hooks, responsive design, and frontend development best practices.
+
 
 ## Author
 
