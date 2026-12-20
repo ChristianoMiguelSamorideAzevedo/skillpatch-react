@@ -1,0 +1,112 @@
+{
+    "employees": [
+        {
+            "id": 1,
+            "name": "Ana Costa",
+            "role": "Frontend Developer",
+            "team": "Engineering",
+            "status": "Active",
+            "progress": 85
+        },
+        {
+            "id": 2,
+            "name": "Bruno Lima",
+            "role": "UX Designer",
+            "team": "Design",
+            "status": "Active",
+            "progress": 60
+        },
+        {
+            "id": 3,
+            "name": "Carla Mendes",
+            "role": "Data Analyst",
+            "team": "Analytics",
+            "status": "In Training",
+            "progress": 40
+        },
+        {
+            "id": 4,
+            "name": "Daniel Rocha",
+            "role": "QA Engineer",
+            "team": "Engineering",
+            "status": "Active",
+            "progress": 100
+        },
+        {
+            "id": 5,
+            "name": "Elisa Martins",
+            "role": "Product Manager",
+            "team": "Product",
+            "status": "In Training",
+            "progress": 72
+        }
+    ],
+    "trainings": [
+        {
+            "id": 101,
+            "title": "React Fundamentals",
+            "category": "Development",
+            "duration": "12 hours",
+            "enrolled": 24,
+            "status": "Active",
+            "description": "Learn reusable components, props, state, and hooks."
+        },
+        {
+            "id": 102,
+            "title": "Cybersecurity Essentials",
+            "category": "Security",
+            "duration": "8 hours",
+            "enrolled": 18,
+            "status": "Active",
+            "description": "Understand security principles and safe digital practices."
+        },
+        {
+            "id": 103,
+            "title": "UX Design Principles",
+            "category": "Design",
+            "duration": "10 hours",
+            "enrolled": 15,
+            "status": "Planned",
+            "description": "Explore user-centered design and accessibility."
+        },
+        {
+            "id": 104,
+            "title": "Data Analytics Basics",
+            "category": "Analytics",
+            "duration": "16 hours",
+            "enrolled": 12,
+            "status": "Active",
+            "description": "Build foundations in data interpretation and reporting."
+        }
+    ],
+    "certifications": [
+        {
+            "id": 201,
+            "employee": "Ana Costa",
+            "title": "React Fundamentals",
+            "issued": "2026-10-15",
+            "status": "Valid"
+        },
+        {
+            "id": 202,
+            "employee": "Daniel Rocha",
+            "title": "Cybersecurity Essentials",
+            "issued": "2026-09-20",
+            "status": "Valid"
+        },
+        {
+            "id": 203,
+            "employee": "Bruno Lima",
+            "title": "UX Design Principles",
+            "issued": "2026-08-12",
+            "status": "Valid"
+        },
+        {
+            "id": 204,
+            "employee": "Carla Mendes",
+            "title": "Data Analytics Basics",
+            "issued": "2026-07-05",
+            "status": "Expired"
+        }
+    ]
+}
