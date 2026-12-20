@@ -91,7 +91,7 @@ Developed as a frontend MVP for an Advanced Frontend Development course.
 
 ## Author
 
-Miguel Samori de Azevedo
+Christiano Miguel Samori de Azevedo
 
 ## License
 
